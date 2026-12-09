@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ironpipe Plumbing — Plumbers in Milwaukee, WI</title>
+<meta name="description" content="Ironpipe Plumbing serves Milwaukee homes and businesses — drain cleaning, leak repair, water heaters, fixture installs, and 24/7 emergency plumbing with clear upfront prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f3f6f8;--card:#ffffff;--ink:#102a3c;--muted:#557080;--line:#d8e2e8;--accent:#b4651f;--accent-dark:#8f4f16;--copper:#e8a34c;--dark:#102a3c}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:50;background:rgba(243,246,248,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:'Archivo',sans-serif;font-size:1.45rem;font-weight:800}
+  .logo svg{width:42px;height:42px;flex-shrink:0}
+  .nav-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .nav-links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:12px 26px;border-radius:6px;transition:.2s;border:2px solid var(--accent)}
+  .btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+  .btn-outline{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  .btn-outline:hover{background:var(--ink);color:#fff}
+  .btn-sm{padding:9px 20px;font-size:.9rem}
+  .hero{position:relative;border-radius:16px;overflow:hidden;margin:32px 0 56px;min-height:480px;display:flex;align-items:flex-end}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,32,46,.88),rgba(10,32,46,.15) 60%)}
+  .hero-content{position:relative;z-index:1;padding:48px;color:#fff;max-width:640px}
+  .hero-content .tag{display:inline-block;background:var(--copper);color:#102a3c;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:4px;margin-bottom:16px}
+  .hero-content h1{font-family:'Archivo',sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;margin-bottom:14px}
+  .hero-content p{font-size:1.05rem;opacity:.94;margin-bottom:24px}
+  .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-btns .btn-outline{color:#fff;border-color:#fff}
+  .hero-btns .btn-outline:hover{background:#fff;color:var(--ink)}
+  section{margin-bottom:64px}
+  .section-head{text-align:center;max-width:620px;margin:0 auto 36px}
+  .section-head .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .section-head h2{font-family:'Archivo',sans-serif;font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;margin-bottom:10px}
+  .section-head p{color:var(--muted)}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .about img{width:100%;border-radius:12px;object-fit:cover;height:340px}
+  .about h2{font-family:'Archivo',sans-serif;font-size:clamp(1.5rem,3vw,2rem);line-height:1.15;margin-bottom:14px}
+  .about p{color:var(--muted);margin-bottom:12px}
+  .about .facts{display:flex;gap:28px;margin-top:20px;flex-wrap:wrap}
+  .about .fact b{display:block;font-family:'Archivo',sans-serif;font-size:1.5rem;color:var(--accent)}
+  .about .fact span{font-size:.88rem;color:var(--muted)}
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .menu-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .menu-card h3{font-family:'Archivo',sans-serif;font-size:1.2rem;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--accent)}
+  .dish{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+  .dish:last-child{border-bottom:none}
+  .dish .name{font-weight:600;font-size:.95rem}
+  .dish .desc{font-size:.85rem;color:var(--muted)}
+  .dish .price{font-weight:700;color:var(--accent);white-space:nowrap}
+  .team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .member{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;text-align:center}
+  .member .initials{width:72px;height:72px;border-radius:50%;background:var(--accent);color:#fff;font-family:'Archivo',sans-serif;font-size:1.6rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .member h3{font-family:'Archivo',sans-serif;font-size:1.15rem;margin-bottom:4px}
+  .member .role{font-size:.88rem;color:var(--accent);font-weight:600;margin-bottom:8px}
+  .member p{font-size:.92rem;color:var(--muted)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .review .stars{color:var(--copper);font-size:1.1rem;letter-spacing:2px;margin-bottom:10px}
+  .review p{font-size:.95rem;color:var(--muted);margin-bottom:14px}
+  .review .who{font-weight:700;font-size:.9rem}
+  .review .who span{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .visit{background:var(--dark);color:#eef4f7;border-radius:16px;padding:48px 32px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  .visit h2{font-family:'Archivo',sans-serif;font-size:1.6rem;margin-bottom:14px}
+  .visit p{opacity:.88;margin-bottom:8px}
+  .visit a{color:#e8a34c;font-weight:600}
+  .visit .hours{width:100%;border-collapse:collapse}
+  .visit .hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:.95rem}
+  .visit .hours td:last-child{text-align:right}
+  .cta{text-align:center}
+  .cta .btn{font-size:1.05rem;padding:15px 36px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;font-size:.9rem;color:var(--muted)}
+  footer a{color:var(--ink);font-weight:600}
+  @media (max-width:860px){
+    .about,.visit{grid-template-columns:1fr}
+    .menu-grid,.reviews,.team{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+    .hero{min-height:380px}
+    .hero-content{padding:32px 24px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#102a3c"/><path d="M14 30V18a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v6" fill="none" stroke="#e8a34c" stroke-width="5" stroke-linecap="round"/><path d="M34 24v6a4 4 0 0 1-8 0v-2" fill="none" stroke="#e8a34c" stroke-width="5" stroke-linecap="round"/><circle cx="18" cy="34" r="3.4" fill="#e8a34c"/><circle cx="36" cy="12" r="1.8" fill="#b4651f"/></svg>
+      Ironpipe Plumbing
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#team">Our Team</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-sm" href="tel:+14145550212">Call (414) 555-0212</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1749532125405-70950966b0e5?q=80&w=2000&auto=format&fit=crop" alt="An Ironpipe plumber repairing pipes in a Milwaukee bathroom">
+    <div class="hero-content">
+      <span class="tag">Plumbers · Milwaukee</span>
+      <h1>Leaks fixed right. Prices quoted up front.</h1>
+      <p>Licensed master plumbers serving Milwaukee homes and businesses since 2009 — drains, leaks, water heaters, and full bathroom work, with a written price before we start and a 24/7 line for emergencies.</p>
+      <div class="hero-btns">
+        <a class="btn" href="#services">See services &amp; prices</a>
+        <a class="btn btn-outline" href="tel:+14145550212">24/7 emergency line</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?q=80&w=1600&auto=format&fit=crop" alt="An Ironpipe plumber fitting drain pipes under a Milwaukee kitchen sink">
+    <div>
+      <h2>Milwaukee plumbers who show up, fix it, and clean up.</h2>
+      <p>Ironpipe started in 2009 with one van and a simple rule: quote the job before touching a wrench, and leave the home cleaner than we found it. Today our licensed, background-checked plumbers serve more than 1,100 homes and businesses across Milwaukee, Wauwatosa, and Shorewood.</p>
+      <p>Every job comes with a written upfront price, parts and labor guaranteed for two years, and shoe covers on every visit — no hourly meter running while we work, and no surprise line items on the bill.</p>
+      <div class="facts">
+        <div class="fact"><b>4.9 ★</b><span>420+ customer reviews</span></div>
+        <div class="fact"><b>1,100+</b><span>Homes served in Milwaukee</span></div>
+        <div class="fact"><b>2009</b><span>Serving Milwaukee since</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-head">
+      <span class="eyebrow">Services &amp; Prices</span>
+      <h2>Every job, priced before we start</h2>
+      <p>Clear, flat-rate pricing on every service. Free estimates on water heaters, repipes, and bathroom remodels — call or stop by and we will walk your home with you.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Repairs &amp; Drains</h3>
+        <div class="dish"><div><div class="name">Drain Cleaning</div><div class="desc">Sinks, tubs, showers &amp; main lines</div></div><div class="price">$89</div></div>
+        <div class="dish"><div><div class="name">Leak Detection &amp; Repair</div><div class="desc">Pipes, joints, slabs &amp; walls</div></div><div class="price">from $120</div></div>
+        <div class="dish"><div><div class="name">Toilet Repair &amp; Replacement</div><div class="desc">Running, leaking, rocking or clogged</div></div><div class="price">from $140</div></div>
+        <div class="dish"><div><div class="name">Sewer Line Repair</div><div class="desc">Camera inspection included</div></div><div class="price">from $350</div></div>
+      </div>
+      <div class="menu-card">
+        <h3>Water Heaters &amp; Fixtures</h3>
+        <div class="dish"><div><div class="name">Water Heater Installation</div><div class="desc">Tank &amp; tankless, haul-away included</div></div><div class="price">from $1,450</div></div>
+        <div class="dish"><div><div class="name">Faucet &amp; Fixture Install</div><div class="desc">Kitchen, bath &amp; outdoor spigots</div></div><div class="price">from $180</div></div>
+        <div class="dish"><div><div class="name">Garbage Disposal Install</div><div class="desc">Supply, install &amp; old-unit removal</div></div><div class="price">from $220</div></div>
+        <div class="dish"><div><div class="name">Sump Pump Install &amp; Repair</div><div class="desc">Backup systems available</div></div><div class="price">from $390</div></div>
+      </div>
+      <div class="menu-card">
+        <h3>Emergency &amp; Remodels</h3>
+        <div class="dish"><div><div class="name">24/7 Emergency Call-Out</div><div class="desc">Burst pipes, flooding &amp; no water</div></div><div class="price">$150</div></div>
+        <div class="dish"><div><div class="name">Bathroom Remodel Plumbing</div><div class="desc">Rough-in, fixtures &amp; finish work</div></div><div class="price">free estimate</div></div>
+        <div class="dish"><div><div class="name">Whole-Home Repipe</div><div class="desc">Copper &amp; PEX, permits handled</div></div><div class="price">free estimate</div></div>
+        <div class="dish"><div><div class="name">Frozen Pipe Thaw &amp; Repair</div><div class="desc">Winter call-outs, same-day service</div></div><div class="price">from $160</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="section-head">
+      <span class="eyebrow">Meet the Team</span>
+      <h2>The plumbers who answer your call</h2>
+      <p>Our plumbers are full-time, uniformed, and licensed — the same experienced crew at your door, not a rotating cast of subcontractors.</p>
+    </div>
+    <div class="team">
+      <div class="member">
+        <div class="initials">MD</div>
+        <h3>Marcus Doyle</h3>
+        <div class="role">Owner &amp; Master Plumber</div>
+        <p>Founded Ironpipe in 2009 after fifteen years on Milwaukee job sites. He still quotes every repipe and remodel himself.</p>
+      </div>
+      <div class="member">
+        <div class="initials">EV</div>
+        <h3>Elena Vasquez</h3>
+        <div class="role">Service Manager</div>
+        <p>Keeps every schedule running and every truck stocked. If a job ever needs rescheduling, Elena is the one who calls you first.</p>
+      </div>
+      <div class="member">
+        <div class="initials">TB</div>
+        <h3>Tom Becker</h3>
+        <div class="role">Journeyman Plumber</div>
+        <p>Twelve years fixing Milwaukee's older homes — cast iron, galvanized pipe, and the quirks of a hundred-year-old basement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="section-head">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2>Milwaukee keeps us busy</h2>
+      <p>4.9 out of 5 from more than 420 neighbors across Milwaukee, Wauwatosa, and Shorewood.</p>
+    </div>
+    <div class="reviews">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Our basement drain backed up on a Sunday night and they were here within the hour. Fixed it, showed us the camera footage, and the price was exactly what they quoted on the phone."</p>
+        <div class="who">Karen S.<span>Bay View · Google review</span></div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"They replaced our water heater the same day we called. Clean work, no mess left behind, and they hauled the old unit away. Fair price and honest people."</p>
+        <div class="who">James &amp; Maria L.<span>Wauwatosa · Google review</span></div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Three other plumbers told us the whole bathroom needed tearing out. Marcus found the leak in twenty minutes and fixed it for a fraction of the price. We will not call anyone else."</p>
+        <div class="who">Dan R.<span>Shorewood · Google review</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div>
+      <h2>Come by the shop</h2>
+      <p>1847 West National Avenue<br>Milwaukee, WI 53204</p>
+      <p><a href="tel:+14145550212">(414) 555-0212</a></p>
+      <p>Free estimates on water heaters, repipes, and remodels. Call ahead and we will walk your home with you — usually within two business days.</p>
+    </div>
+    <div>
+      <table class="hours">
+        <tr><td>Monday – Friday</td><td>7:00 AM – 6:00 PM</td></tr>
+        <tr><td>Saturday</td><td>8:00 AM – 2:00 PM</td></tr>
+        <tr><td>Sunday</td><td>Emergency calls only</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="cta">
+    <a class="btn" href="tel:+14145550212">Call a plumber — (414) 555-0212</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Ironpipe Plumbing · Milwaukee, WI</p>
+    <p>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></p>
+  </div>
+</footer>
+</body>
+</html>
